@@ -1,0 +1,11 @@
+# Minimal NLF configuration for hmr_realtime
+# Adjust smpl_root to point to your resource directory containing:
+#   - nlf/nlf_l_multi.torchscript   (NLF checkpoint, ~473MB)
+#   - smpl/                          (SMPL model files)
+
+SMPL_DEMO:
+  smpl_root: '/home/mpark/code/diff_renderer_240909/diff_rendering_updated/src/resource'
+  nlf_ckpt: 'nlf/nlf_l_multi.torchscript'
+  gender: male
+  num_betas: 10
+  use_pca: False
